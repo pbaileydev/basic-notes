@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name ="Default">#fff59d</color>
+    <color name ="BlueBackground">#80deea</color>
+    <color name ="List_Default">#fdd835</color>
+    <color name ="Wave_List">#00acc1</color>
+    <color name="Neon_Green">#c6ff00</color>
+    <color name="BlackBackground">#e0e0e0</color>
+    <color name="WhiteBackground">@android:color/white</color>
+    <color name="Pink">#f48fb1</color>
+    <color name="Light_pink">#fce4ec</color>
+    <color name="MintBackground">#b9f6ca</color>
+    <color name="MintCard">#00e676</color>
+</resources>

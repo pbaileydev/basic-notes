@@ -1,0 +1,42 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@android:color/holo_orange_light</item>
+        <item name="colorPrimaryDark">#ffca28</item>
+        <item name="colorAccent">#ff6f00</item>
+        <item name="android:fontFamily">sans-serif-condensed-light</item>
+    </style>
+    <style name="ClearSky" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#1b5e20</item>
+        <item name="colorPrimaryDark">#81c784</item>
+        <item name="colorAccent">#1b5e20</item>
+        <item name="android:fontFamily">sans-serif-condensed-light</item>
+    </style>
+    <style name="NeonLights" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#40c4ff</item>
+        <item name="colorPrimaryDark">#f48fb1</item>
+        <item name="colorAccent">@color/Pink</item>
+        <item name="android:fontFamily">sans-serif-condensed-light</item>
+    </style>
+    <style name="Minimalist" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@android:color/darker_gray</item>
+        <item name="colorPrimaryDark">@android:color/white</item>
+        <item name="colorAccent">@android:color/darker_gray</item>
+        <item name="android:fontFamily">sans-serif-condensed-light</item>
+    </style>
+    <style name="TextLook">
+        <item name="android:textSize">23sp</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+    <style name="NewNote">
+        <item name="android:textSize">23sp</item>
+        <item name="android:textColor">@android:color/holo_red_light</item>
+        <item name="android:fontFamily">sans-serif-condensed-light</item>
+    </style>
+
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@+id/card"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="5dp"
+    android:layout_marginTop="5dp"
+    android:background="#fdd835"
+    app:cardCornerRadius="10dp"
+    android:elevation="2dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height= "wrap_content"
+    >
+    <TextView
+        style="@style/TextLook"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:id="@+id/text2"
+        />
+    <TextView
+        style="@style/TextLook"
+        android:textStyle="normal"
+        android:layout_width="match_parent"
+        android:layout_below="@id/text2"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:id="@+id/text1"
+        />
+    <TextView
+        android:id="@+id/description_item"
+        style="@style/TextLook"
+        android:layout_width="match_parent"
+        android:layout_height="33dp"
+        android:layout_below="@id/text1"
+        android:textStyle="italic" />
+
+
+
+
+</RelativeLayout>
+</androidx.cardview.widget.CardView>
